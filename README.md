@@ -2,6 +2,8 @@
 
 Ask your AI assistant about your e-commerce store's marketing performance, answered from your own Aimerce data.
 
+*Example conversation (illustrative numbers):*
+
 > **You:** Why did Meta revenue drop last Tuesday?
 >
 > **Claude:** Meta spend was flat, and sessions from Meta were down only 4%, but checkout-to-purchase fell from 41% to 28% that day across all channels. Store orders dropped too, so this looks like a site-wide checkout issue rather than a Meta problem. The campaign mix didn't change.

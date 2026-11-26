@@ -1,0 +1,16 @@
+{
+  "name": "aimerce-plugins",
+  "description": "Aimerce plugins for AI assistants: read-only access to your store's attribution, ad spend, ROAS, orders, products and Klaviyo data.",
+  "owner": {
+    "name": "Aimerce Inc.",
+    "email": "support@aimerce.ai"
+  },
+  "plugins": [
+    {
+      "name": "aimerce",
+      "source": "./",
+      "description": "Ask about your store's attribution, ad spend, ROAS, orders, products and Klaviyo performance, read-only from Aimerce.",
+      "version": "0.1.0"
+    }
+  ]
+}

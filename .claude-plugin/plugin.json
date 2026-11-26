@@ -1,0 +1,25 @@
+{
+  "name": "aimerce",
+  "version": "0.1.0",
+  "description": "Read-only access to your e-commerce store's Aimerce data: marketing attribution, ad spend and ROAS, orders, products, profit and Klaviyo, with skills for querying, comparing attribution models and diagnosing drops.",
+  "author": {
+    "name": "Aimerce Inc.",
+    "email": "support@aimerce.ai",
+    "url": "https://www.aimerce.ai"
+  },
+  "homepage": "https://www.aimerce.ai",
+  "repository": "https://github.com/aimerce/aimerce-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "attribution",
+    "ecommerce",
+    "shopify",
+    "marketing",
+    "roas",
+    "ad-spend",
+    "klaviyo",
+    "analytics",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://www.aimerce.ai/policy"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "aimerce",
+  "version": "0.1.0",
+  "description": "Read-only access to your e-commerce store's Aimerce data: attribution, ad spend, ROAS, orders, products and Klaviyo.",
+  "mcpServers": {
+    "aimerce": {
+      "httpUrl": "https://aglb.aimerce.ai/data/mcp"
+    }
+  }
+}

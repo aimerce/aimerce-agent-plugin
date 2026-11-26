@@ -1,0 +1,56 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aimerce",
+  "version": "0.1.0",
+  "description": "Read-only access to an e-commerce store's Aimerce data: marketing attribution, ad spend and ROAS, orders, products, profit and Klaviyo email performance.",
+  "author": {
+    "name": "Aimerce Inc.",
+    "email": "support@aimerce.ai",
+    "url": "https://www.aimerce.ai"
+  },
+  "homepage": "https://www.aimerce.ai",
+  "keywords": [
+    "attribution",
+    "ecommerce",
+    "shopify",
+    "marketing",
+    "roas",
+    "ad spend",
+    "klaviyo",
+    "analytics"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Aimerce",
+        "shortDescription": "Store attribution & ad data",
+        "longDescription": "Aimerce connects ChatGPT to your e-commerce store's first-party data so you can ask about marketing performance in plain language and get answers grounded in your own numbers.\n\nWhat you can ask about:\n- Attribution by channel (Facebook, Instagram, Google, TikTok, Pinterest, Snapchat, Bing, Klaviyo, AI assistants and more), with new vs returning customers and several attribution models\n- Meta and Google campaign, ad set and ad performance: spend, impressions, clicks, attributed revenue and ROAS\n- Observed touchpoints behind an individual order\n- Traffic and the session funnel from page view to purchase\n- Shopify orders, products, profit after product costs and customer cohorts\n- Klaviyo flow and campaign performance\n- Your saved Aimerce dashboards, for any date range up to 90 days\n\nHow it works: sign in to Aimerce, check the store, and approve read-only access. ChatGPT can only read data; it can't change anything in your store, ad accounts or Aimerce. Dates follow your store's timezone, and missing data is reported as unavailable rather than zero. You can revoke access at any time from Data API & MCP in the Aimerce dashboard.\n\nRequires an Aimerce account with a connected store on the Growth plan.",
+        "developerName": "Aimerce Inc.",
+        "category": "Productivity",
+        "capabilities": [
+          "Revenue and orders by marketing channel",
+          "Meta and Google campaign, ad set and ad ROAS",
+          "Order-level attribution touchpoints",
+          "Traffic and conversion funnel",
+          "Shopify orders, products, profit and cohorts",
+          "Klaviyo flow and campaign performance",
+          "Run saved Aimerce dashboards"
+        ],
+        "websiteURL": "https://www.aimerce.ai",
+        "supportURL": "https://aimerce.notion.site/416586288006815193b3f583005f8953",
+        "privacyPolicyURL": "https://www.aimerce.ai/policy",
+        "termsOfServiceURL": "https://www.aimerce.ai/terms-of-service",
+        "defaultPrompt": [
+          "Show revenue and orders by channel for the last 7 days.",
+          "Which Meta campaigns had the best ROAS last week?",
+          "What were my top products last month?"
+        ],
+        "brandColor": "#101010",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  },
+  "repository": "https://github.com/aimerce/aimerce-agent-plugin",
+  "license": "MIT"
+}

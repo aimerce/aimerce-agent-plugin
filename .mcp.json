@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aimerce": {
+      "type": "http",
+      "url": "https://aglb.aimerce.ai/data/mcp"
+    }
+  }
+}

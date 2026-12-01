@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README: Claude connects from its connector directory; the custom connector steps stay as a fallback.
+
 ## 0.1.0 — 2026-11-26
 
 - First version: the Aimerce Data MCP (OAuth sign-in) for Claude, Claude Code, ChatGPT, Codex, Gemini CLI and other MCP clients.

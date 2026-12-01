@@ -33,11 +33,13 @@ This plugin connects your assistant to the **Aimerce Data MCP** (`https://aglb.a
 /plugin install aimerce@aimerce-plugins
 ```
 
-Then type `/mcp`, pick **aimerce** and choose **Authenticate**.
+Then type `/mcp`, pick **aimerce** and choose **Authenticate**. The plugin adds the three skills below. If you already connected Aimerce in Claude with the same account, the connector is there too; you only need the plugin for the skills.
 
 ### Claude (web, desktop, mobile)
 
-Customize → Connectors → **+ Add → Add custom connector**. Name `Aimerce`, URL `https://aglb.aimerce.ai/data/mcp`, keep **Sign in now**, click **Add**, then **Connect** and **Allow**. Connectors added in Claude also work in Claude Code when you sign in with the same account.
+Aimerce is in Claude's connector directory. Customize → Connectors → **Discover**, search for **Aimerce**, open it and click **Connect** (**Connect for your team** on a Team or Enterprise plan), then **Allow** on the Aimerce page. Connectors added in Claude also work in Claude Code when you sign in with the same account.
+
+On a Team or Enterprise plan, an owner may need to allow the connector first. If it isn't listed for you, add it as a custom connector instead: **+ Add → Add custom connector**, name `Aimerce`, URL `https://aglb.aimerce.ai/data/mcp`, keep **Sign in now**, click **Add**, then **Connect** and **Allow**.
 
 ### ChatGPT
 

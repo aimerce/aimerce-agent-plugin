@@ -5,7 +5,7 @@ description: Use when the user asks for numbers from their Aimerce store — att
 
 # Querying Aimerce store data
 
-Aimerce is read-only. Every connection reads one store, in that store's timezone.
+Aimerce is read-only. Every tool call reads one store, in that store's timezone. A connection can read several linked stores.
 
 ## Before the first query
 
@@ -14,6 +14,14 @@ Call `get_connection_info` once per conversation. It returns the store, its **ti
 - Resolve relative dates ("last week", "yesterday") in the **store's timezone**, not the user's.
 - Avoid asking for attribution before `attributionStartedAt`: those days have no attribution data. Say so instead of reporting zeros.
 - Skip tools the key has no scope for.
+
+## Which store
+
+- `get_connection_info` describes the store that made the connection. Call `list_stores` when the user names a store, or asks about "all my stores".
+- Pass the store's domain as `store` on every tool call for it. Omitted reads the connection's own store.
+- If a name matches more than one store, ask which. A store with `readable: false` has no Data API & MCP on its plan; say so.
+- Each result carries `store`. Report each store separately, and call `get_connection_info` with `store` for that store's timezone before resolving its dates.
+- Never add up revenue across stores silently: currencies and attribution start dates differ. Show per-store numbers, then a total only if the currencies match.
 
 ## Pick the tool
 

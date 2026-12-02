@@ -84,7 +84,7 @@ Skills are plain instructions for the assistant. They don't run code.
 ## Your data
 
 - **Read-only.** The assistant can read your store's data; it can't change anything in your store, ad accounts or Aimerce.
-- **One store per connection**, the one you approved.
+- **Your linked stores.** A connection reads the store you approved and any stores linked to it in **Data API & MCP → Linked stores**. Name the store in your question ("last week's revenue for my EU store"); otherwise the assistant reads the store you approved.
 - **No customer contact details or raw events** are returned.
 - Revoke access any time in the Aimerce dashboard: **Data API & MCP → Manage keys**.
 - [Privacy policy](https://www.aimerce.ai/policy) · [Terms of service](https://www.aimerce.ai/terms-of-service)
